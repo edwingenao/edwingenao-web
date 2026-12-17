@@ -98,6 +98,18 @@ a{transition:color .2s}
 @media (max-width:700px){.wa{right:16px;bottom:16px}}
 @media (prefers-reduced-motion:no-preference){.wa{animation:fade .6s ease-out 1.6s both;transition:background-color .25s,transform .25s}.wa:hover{transform:translateY(-2px)}}
 </style>
+<style>
+.pf-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:64px 40px}
+.pf-card{margin:0;min-width:0}
+.pf-img{aspect-ratio:4/3;box-sizing:border-box;display:flex;align-items:flex-end;padding:14px 16px;margin-bottom:20px;background:#CDBE9F;color:#5B4A3C;font-family:'Archivo',sans-serif;font-size:13px}
+.pf-img img{display:block;width:100%;height:100%;object-fit:cover}
+.pf-meta{margin:0 0 6px;font-family:'Archivo',sans-serif;font-size:14px;color:#5B4A3C}
+.pf-name{margin:0 0 6px;font-family:'Archivo',sans-serif;font-stretch:125%;font-weight:300;font-size:30px;line-height:1.1;letter-spacing:-0.02em}
+.pf-role{margin:0 0 10px;font-family:'Archivo',sans-serif;font-size:14px;color:#5B4A3C}
+.pf-desc{margin:0;color:#3E2E23;font-size:18px;line-height:1.55}
+.tbd{color:#7A5216;border-bottom:1px dashed #7A5216}
+@media (max-width:700px){.pf-grid{grid-template-columns:1fr;gap:48px}.pf-name{font-size:26px}}
+</style>
 </head>
 <body>
 
@@ -109,6 +121,7 @@ a{transition:color .2s}
 <div style="display:flex;flex-wrap:wrap;gap:12px 36px;font-family:'Archivo',sans-serif;font-size:15px">
 <a href="#career" style="text-decoration:none">Carrera</a>
 <a href="#practice" style="text-decoration:none">Práctica de arquitectura</a>
+<a href="#projects" style="text-decoration:none">Proyectos</a>
 <a href="#eskala" style="text-decoration:none">Bienes raíces</a>
 <a href="#contact" style="text-decoration:none">Contacto</a>
 <a href="/" hreflang="en" lang="en" style="text-decoration:none">English</a>
@@ -244,6 +257,100 @@ a{transition:color .2s}
 <div style="flex:1 1 380px;font-family:'Archivo',sans-serif;font-stretch:125%;font-weight:300;font-size:clamp(36px,5vw,72px);line-height:1;letter-spacing:-0.025em">Institucional</div>
 <div style="flex:1 1 300px;max-width:440px;color:#3E2E23">Entornos complejos que equilibran desempeño, identidad y experiencia humana, dentro de la práctica global de Gensler.</div>
 </div>
+</div>
+</section>
+
+<section id="projects" aria-labelledby="projects-h" style="box-sizing:border-box;padding:104px 56px 112px;background:#E6DAC2">
+<h2 id="projects-h" style="margin:0 0 24px;font-family:'Archivo',sans-serif;font-stretch:125%;font-weight:300;font-size:clamp(40px,6vw,88px);line-height:0.95;letter-spacing:-0.03em">Proyectos seleccionados</h2>
+<p style="margin:0 0 64px;max-width:640px;font-size:22px;line-height:1.55;color:#3E2E23">Viviendas, torres y espacios de trabajo diseñados en la República Dominicana, seguidos de trabajos académicos en la PUCMM.</p>
+<div class="pf-grid">
+<article class="pf-card">
+<div class="pf-img" role="img" aria-label="Pavilion"><span>Imagen por añadir</span></div>
+<p class="pf-meta"><span class="tbd">Año por confirmar</span> · Piantini, Santo Domingo</p>
+<h3 class="pf-name">Pavilion</h3>
+<p class="pf-role">Con Pérez Morales &amp; Asocs.</p>
+<p class="pf-desc">Torre residencial de 28 niveles con 25 viviendas privadas de 550 m² cada una, más de 23.000 m² en total.</p>
+</article>
+<article class="pf-card">
+<div class="pf-img" role="img" aria-label="VIBE Residences"><span>Imagen por añadir</span></div>
+<p class="pf-meta">2018 · Bayahibe, La Romana</p>
+<h3 class="pf-name">VIBE Residences</h3>
+<p class="pf-role">Con Constructora Interamericana (CINTER)</p>
+<p class="pf-desc">Proyecto residencial de 92 apartamentos vacacionales.</p>
+</article>
+<article class="pf-card">
+<div class="pf-img" role="img" aria-label="Villa AM"><span>Imagen por añadir</span></div>
+<p class="pf-meta"><span class="tbd">Año por confirmar</span> · Santiago</p>
+<h3 class="pf-name">Villa AM</h3>
+<p class="pf-role"><span class="tbd">Rol por confirmar</span></p>
+<p class="pf-desc">Vivienda privada de más de 400 m², con cuatro habitaciones y cuatro baños y medio.</p>
+</article>
+<article class="pf-card">
+<div class="pf-img" role="img" aria-label="Residencia ALN"><span>Imagen por añadir</span></div>
+<p class="pf-meta"><span class="tbd">Año por confirmar</span> · Santiago</p>
+<h3 class="pf-name">Residencia ALN</h3>
+<p class="pf-role"><span class="tbd">Rol por confirmar</span></p>
+<p class="pf-desc">Rediseño de una vivienda privada de 250 m².</p>
+</article>
+<article class="pf-card">
+<div class="pf-img" role="img" aria-label="Centro de Terapia"><span>Imagen por añadir</span></div>
+<p class="pf-meta"><span class="tbd">Año por confirmar</span> · Gaspar Hernández, Espaillat</p>
+<h3 class="pf-name">Centro de Terapia</h3>
+<p class="pf-role"><span class="tbd">Rol por confirmar</span></p>
+<p class="pf-desc">Centro privado de terapia y rehabilitación física de unos 200 m².</p>
+</article>
+<article class="pf-card">
+<div class="pf-img" role="img" aria-label="Edificio corporativo Yeyo Ochoa Group"><span>Imagen por añadir</span></div>
+<p class="pf-meta">2015 · Santiago</p>
+<h3 class="pf-name">Edificio corporativo Yeyo Ochoa Group</h3>
+<p class="pf-role">Con Willy N. Rodríguez y Bianca Pérez</p>
+<p class="pf-desc">Edificio de oficinas corporativas para el Grupo Yeyo Ochoa.</p>
+</article>
+<article class="pf-card">
+<div class="pf-img" role="img" aria-label="Torre de uso mixto"><span>Imagen por añadir</span></div>
+<p class="pf-meta"><span class="tbd">Año por confirmar</span> · Distrito Nacional</p>
+<h3 class="pf-name">Torre de uso mixto</h3>
+<p class="pf-role">Concurso cerrado, con Javier Pérez</p>
+<p class="pf-desc">Torre de 31 niveles con 66 viviendas y más de 1.500 m² comerciales, más de 26.000 m² en total.</p>
+</article>
+<article class="pf-card">
+<div class="pf-img" role="img" aria-label="Villa en Casa de Campo"><span>Imagen por añadir</span></div>
+<p class="pf-meta"><span class="tbd">Año por confirmar</span> · Casa de Campo, La Romana</p>
+<h3 class="pf-name">Villa en Casa de Campo</h3>
+<p class="pf-role"><span class="tbd">Rol por confirmar</span></p>
+<p class="pf-desc">Casa vacacional de más de 1.300 m² en dos niveles y sótano, con cinco habitaciones.</p>
+</article>
+<article class="pf-card">
+<div class="pf-img" role="img" aria-label="Residencia Liranzo I"><span>Imagen por añadir</span></div>
+<p class="pf-meta"><span class="tbd">Año por confirmar</span> · <span class="tbd">Ubicación por confirmar</span></p>
+<h3 class="pf-name">Residencia Liranzo I</h3>
+<p class="pf-role"><span class="tbd">Rol por confirmar</span></p>
+<p class="pf-desc"><span class="tbd">Descripción por añadir</span></p>
+</article>
+</div>
+<h3 style="margin:96px 0 40px;padding-top:28px;border-top:1px solid rgba(42,26,18,0.3);font-family:'Archivo',sans-serif;font-size:15px;font-weight:600;color:#7A5216">Trabajo académico · PUCMM</h3>
+<div class="pf-grid">
+<article class="pf-card">
+<div class="pf-img" role="img" aria-label="Vivienda social Arroyo Gurabo"><span>Imagen por añadir</span></div>
+<p class="pf-meta">2010 · Santiago</p>
+<h3 class="pf-name">Vivienda social Arroyo Gurabo</h3>
+<p class="pf-role">PUCMM, Diseño IX. Proyecto en equipo</p>
+<p class="pf-desc">Viviendas para las familias desplazadas del río, que conservan sus puentes y las vistas de sus antiguas casas.</p>
+</article>
+<article class="pf-card">
+<div class="pf-img" role="img" aria-label="Parque lineal Arroyo Gurabo"><span>Imagen por añadir</span></div>
+<p class="pf-meta"><span class="tbd">Año por confirmar</span> · Santiago</p>
+<h3 class="pf-name">Parque lineal Arroyo Gurabo</h3>
+<p class="pf-role">PUCMM, proyecto final de grado. Con Daniel Infante y George Heinsen</p>
+<p class="pf-desc">Recuperación de todo el río como parque lineal con jardín botánico, centro de arte y sala de conciertos. Edwin diseñó la sala de conciertos.</p>
+</article>
+<article class="pf-card">
+<div class="pf-img" role="img" aria-label="Estación de tren de Santiago"><span>Imagen por añadir</span></div>
+<p class="pf-meta">2010 · Santiago</p>
+<h3 class="pf-name">Estación de tren de Santiago</h3>
+<p class="pf-role">PUCMM, Diseño VIII</p>
+<p class="pf-desc">Estación regional junto al aeropuerto internacional, a la entrada de la ciudad.</p>
+</article>
 </div>
 </section>
 

@@ -98,6 +98,18 @@ a{transition:color .2s}
 @media (max-width:700px){.wa{right:16px;bottom:16px}}
 @media (prefers-reduced-motion:no-preference){.wa{animation:fade .6s ease-out 1.6s both;transition:background-color .25s,transform .25s}.wa:hover{transform:translateY(-2px)}}
 </style>
+<style>
+.pf-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:64px 40px}
+.pf-card{margin:0;min-width:0}
+.pf-img{aspect-ratio:4/3;box-sizing:border-box;display:flex;align-items:flex-end;padding:14px 16px;margin-bottom:20px;background:#CDBE9F;color:#5B4A3C;font-family:'Archivo',sans-serif;font-size:13px}
+.pf-img img{display:block;width:100%;height:100%;object-fit:cover}
+.pf-meta{margin:0 0 6px;font-family:'Archivo',sans-serif;font-size:14px;color:#5B4A3C}
+.pf-name{margin:0 0 6px;font-family:'Archivo',sans-serif;font-stretch:125%;font-weight:300;font-size:30px;line-height:1.1;letter-spacing:-0.02em}
+.pf-role{margin:0 0 10px;font-family:'Archivo',sans-serif;font-size:14px;color:#5B4A3C}
+.pf-desc{margin:0;color:#3E2E23;font-size:18px;line-height:1.55}
+.tbd{color:#7A5216;border-bottom:1px dashed #7A5216}
+@media (max-width:700px){.pf-grid{grid-template-columns:1fr;gap:48px}.pf-name{font-size:26px}}
+</style>
 </head>
 <body>
 
@@ -109,6 +121,7 @@ a{transition:color .2s}
 <div style="display:flex;flex-wrap:wrap;gap:12px 36px;font-family:'Archivo',sans-serif;font-size:15px">
 <a href="#career" style="text-decoration:none">Career</a>
 <a href="#practice" style="text-decoration:none">Architecture practice</a>
+<a href="#projects" style="text-decoration:none">Projects</a>
 <a href="#eskala" style="text-decoration:none">Real estate</a>
 <a href="#contact" style="text-decoration:none">Contact</a>
 <a href="es.html" hreflang="es" lang="es" style="text-decoration:none">Español</a>
@@ -244,6 +257,100 @@ a{transition:color .2s}
 <div style="flex:1 1 380px;font-family:'Archivo',sans-serif;font-stretch:125%;font-weight:300;font-size:clamp(36px,5vw,72px);line-height:1;letter-spacing:-0.025em">Institutional</div>
 <div style="flex:1 1 300px;max-width:440px;color:#3E2E23">Complex environments that balance performance, identity and human experience, within Gensler's global practice.</div>
 </div>
+</div>
+</section>
+
+<section id="projects" aria-labelledby="projects-h" style="box-sizing:border-box;padding:104px 56px 112px;background:#E6DAC2">
+<h2 id="projects-h" style="margin:0 0 24px;font-family:'Archivo',sans-serif;font-stretch:125%;font-weight:300;font-size:clamp(40px,6vw,88px);line-height:0.95;letter-spacing:-0.03em">Selected projects</h2>
+<p style="margin:0 0 64px;max-width:640px;font-size:22px;line-height:1.55;color:#3E2E23">Homes, towers and workplaces designed in the Dominican Republic, followed by academic work from PUCMM.</p>
+<div class="pf-grid">
+<article class="pf-card">
+<div class="pf-img" role="img" aria-label="Pavilion"><span>Image to come</span></div>
+<p class="pf-meta"><span class="tbd">Year to confirm</span> · Piantini, Santo Domingo</p>
+<h3 class="pf-name">Pavilion</h3>
+<p class="pf-role">With Pérez Morales &amp; Asocs.</p>
+<p class="pf-desc">A 28-storey residential tower with 25 private homes of 550 m² each, over 23,000 m² in all.</p>
+</article>
+<article class="pf-card">
+<div class="pf-img" role="img" aria-label="VIBE Residences"><span>Image to come</span></div>
+<p class="pf-meta">2018 · Bayahibe, La Romana</p>
+<h3 class="pf-name">VIBE Residences</h3>
+<p class="pf-role">With Constructora Interamericana (CINTER)</p>
+<p class="pf-desc">A residential project of 92 holiday apartments.</p>
+</article>
+<article class="pf-card">
+<div class="pf-img" role="img" aria-label="Villa AM"><span>Image to come</span></div>
+<p class="pf-meta"><span class="tbd">Year to confirm</span> · Santiago</p>
+<h3 class="pf-name">Villa AM</h3>
+<p class="pf-role"><span class="tbd">Role to confirm</span></p>
+<p class="pf-desc">A private home of more than 400 m², with four bedrooms and four and a half baths.</p>
+</article>
+<article class="pf-card">
+<div class="pf-img" role="img" aria-label="Residencia ALN"><span>Image to come</span></div>
+<p class="pf-meta"><span class="tbd">Year to confirm</span> · Santiago</p>
+<h3 class="pf-name">Residencia ALN</h3>
+<p class="pf-role"><span class="tbd">Role to confirm</span></p>
+<p class="pf-desc">Redesign of a 250 m² private home.</p>
+</article>
+<article class="pf-card">
+<div class="pf-img" role="img" aria-label="Centro de Terapia"><span>Image to come</span></div>
+<p class="pf-meta"><span class="tbd">Year to confirm</span> · Gaspar Hernández, Espaillat</p>
+<h3 class="pf-name">Centro de Terapia</h3>
+<p class="pf-role"><span class="tbd">Role to confirm</span></p>
+<p class="pf-desc">A private therapy and physical rehabilitation centre of about 200 m².</p>
+</article>
+<article class="pf-card">
+<div class="pf-img" role="img" aria-label="Yeyo Ochoa Group headquarters"><span>Image to come</span></div>
+<p class="pf-meta">2015 · Santiago</p>
+<h3 class="pf-name">Yeyo Ochoa Group headquarters</h3>
+<p class="pf-role">With Willy N. Rodríguez and Bianca Pérez</p>
+<p class="pf-desc">A corporate office building for the Yeyo Ochoa Group.</p>
+</article>
+<article class="pf-card">
+<div class="pf-img" role="img" aria-label="Mixed-use tower"><span>Image to come</span></div>
+<p class="pf-meta"><span class="tbd">Year to confirm</span> · Distrito Nacional</p>
+<h3 class="pf-name">Mixed-use tower</h3>
+<p class="pf-role">Closed competition, with Javier Pérez</p>
+<p class="pf-desc">A 31-storey tower with 66 homes and over 1,500 m² of retail, more than 26,000 m² in all.</p>
+</article>
+<article class="pf-card">
+<div class="pf-img" role="img" aria-label="Casa de Campo villa"><span>Image to come</span></div>
+<p class="pf-meta"><span class="tbd">Year to confirm</span> · Casa de Campo, La Romana</p>
+<h3 class="pf-name">Casa de Campo villa</h3>
+<p class="pf-role"><span class="tbd">Role to confirm</span></p>
+<p class="pf-desc">A holiday home of more than 1,300 m² on two floors and a basement, with five bedrooms.</p>
+</article>
+<article class="pf-card">
+<div class="pf-img" role="img" aria-label="Residencia Liranzo I"><span>Image to come</span></div>
+<p class="pf-meta"><span class="tbd">Year to confirm</span> · <span class="tbd">Location to confirm</span></p>
+<h3 class="pf-name">Residencia Liranzo I</h3>
+<p class="pf-role"><span class="tbd">Role to confirm</span></p>
+<p class="pf-desc"><span class="tbd">Description to come</span></p>
+</article>
+</div>
+<h3 style="margin:96px 0 40px;padding-top:28px;border-top:1px solid rgba(42,26,18,0.3);font-family:'Archivo',sans-serif;font-size:15px;font-weight:600;color:#7A5216">Academic work · PUCMM</h3>
+<div class="pf-grid">
+<article class="pf-card">
+<div class="pf-img" role="img" aria-label="Arroyo Gurabo social housing"><span>Image to come</span></div>
+<p class="pf-meta">2010 · Santiago</p>
+<h3 class="pf-name">Arroyo Gurabo social housing</h3>
+<p class="pf-role">PUCMM, Design IX. Team project</p>
+<p class="pf-desc">Homes for families displaced from the river, keeping their bridges and the views from their old houses.</p>
+</article>
+<article class="pf-card">
+<div class="pf-img" role="img" aria-label="Arroyo Gurabo linear park"><span>Image to come</span></div>
+<p class="pf-meta"><span class="tbd">Year to confirm</span> · Santiago</p>
+<h3 class="pf-name">Arroyo Gurabo linear park</h3>
+<p class="pf-role">PUCMM, final degree project. With Daniel Infante and George Heinsen</p>
+<p class="pf-desc">The whole river recovered as a linear park with a botanical garden, art centre and concert hall. Edwin designed the concert hall.</p>
+</article>
+<article class="pf-card">
+<div class="pf-img" role="img" aria-label="Santiago railway station"><span>Image to come</span></div>
+<p class="pf-meta">2010 · Santiago</p>
+<h3 class="pf-name">Santiago railway station</h3>
+<p class="pf-role">PUCMM, Design VIII</p>
+<p class="pf-desc">A regional station by the international airport, at the entrance to the city.</p>
+</article>
 </div>
 </section>
 
